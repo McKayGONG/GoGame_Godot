@@ -1,0 +1,95 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/result/game_result.gd" id="1"]
+
+[node name="GameResult" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.95, 0.96, 0.94, 1)
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300
+offset_top = -345
+offset_right = 300
+offset_bottom = 345
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="VBox" type="VBoxContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="ResultTitle" type="Label" parent="Scroll/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0.45, 0.32, 0.12, 1)
+text = "对局结束"
+horizontal_alignment = 1
+
+[node name="ResultDetail" type="Label" parent="Scroll/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.3, 0.28, 0.22, 1)
+text = ""
+horizontal_alignment = 1
+
+[node name="NpcDialogue" type="RichTextLabel" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 100)
+theme_override_font_sizes/normal_font_size = 17
+theme_override_colors/default_color = Color(0.35, 0.3, 0.22, 1)
+bbcode_enabled = true
+text = ""
+
+[node name="Spacer" type="Control" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 5)
+
+[node name="NextButton" type="Button" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 46)
+theme_override_font_sizes/font_size = 20
+text = "继续"
+
+[node name="ReplayButton" type="Button" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 38)
+theme_override_font_sizes/font_size = 17
+text = "棋谱回放"
+
+[node name="SaveRecordButton" type="Button" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 38)
+theme_override_font_sizes/font_size = 17
+text = "保存棋谱 (SGF)"
+
+[node name="RetryButton" type="Button" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 46)
+theme_override_font_sizes/font_size = 20
+text = "再来一局"
+
+[node name="MenuButton" type="Button" parent="Scroll/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 38)
+theme_override_font_sizes/font_size = 17
+text = "返回章节选择"

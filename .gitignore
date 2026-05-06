@@ -1,0 +1,33 @@
+# Godot 临时文件
+.godot/
+*.import
+
+# 运行时产物
+gtp_logs/
+build/
+
+# Godot 编辑器二进制（太大不进 git）
+*.exe
+
+# 压缩包
+*.zip
+
+# Firebase config (NEVER commit credentials)
+scripts/firebase_config.gd
+
+# Excluded from public repo (too large / replicable / licensing)
+assets/sgf/
+assets/audio/
+assets/fonts/
+data/
+engines/
+
+# OS files
+.DS_Store
+Thumbs.db
+nul
+scripts/nul
+
+# IDE
+.vscode/
+.idea/

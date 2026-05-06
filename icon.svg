@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#2D1F0E"/>
+  <circle cx="45" cy="55" r="20" fill="#111"/>
+  <circle cx="83" cy="55" r="20" fill="#EEE" stroke="#333" stroke-width="1.5"/>
+  <text x="64" y="110" text-anchor="middle" fill="#C9A84C" font-size="18" font-family="serif">棋魂</text>
+</svg>
